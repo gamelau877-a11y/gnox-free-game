@@ -1,13 +1,1 @@
-{
-  "games": [
-    {
-      "title": "Tên game miễn phí mới",
-      "youtube": "https://youtu.be/xxxxxxxxxxx",
-      "meta": "Update 4/12/2026",
-      "downloads": [
-        { "label": "Hướng Dẫn", "url": "https://youtu.be/xxxxxxxxxxx" },
-        { "label": "Script(.lua)", "url": "https://link4sub.com/xxxxxxxx" }
-      ]
-    }
-  ]
-}
+
