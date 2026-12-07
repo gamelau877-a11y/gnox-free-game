@@ -1,1 +1,16 @@
-
+{
+  "games": [
+    {
+      "title": "Script GameGuardian Bug(Fix )",
+      "youtube": "https://youtu.be/z-qRTj6ShcU?si=Qeh7bPbu_Xjhc9vA",
+      "meta": "Update 4/12/2026",
+      "downloads": [
+        { "label": "Hướng Dẫn", "url": "https://youtu.be/z-qRTj6ShcU?si=Qeh7bPbu_Xjhc9vA" },
+        { "label": "Script(.lua)", "url": "https://link4sub.com/jcsgphkm" },
+        { "label": "GameGuardian(.apk)", "url": " https://gameguardian.net/forum/files/file/2-gameguardian/" },
+        { "label": "Virtual Master(.apk)", "url": " https://apkpure.com/virtual-master-android-clone/com.clone.android.dual.space" },
+        { "label": "Liên hệ", "url": "https://zalo.me/g/sqeyzjiro3tcac2knbrw" }
+      ]
+    }
+  ]
+}
